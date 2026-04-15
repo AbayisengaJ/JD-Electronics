@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Report | JD Electronics Rwanda</title>
+  <meta name="description" content="Project report for the JD Electronics Rwanda front-end website.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">JD</span>
+        <span><strong>JD Electronics</strong><small>Rwanda</small></span>
+      </a>
+      <div class="header-meta">
+        <p class="greeting" data-greeting>Welcome back</p>
+        <p class="clock" data-clock>00:00:00</p>
+      </div>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="container nav-shell">
+      <nav class="site-nav" data-site-nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle>Switch Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Documentation</p>
+        <h1>Project report for the JD Electronics Rwanda website.</h1>
+        <p class="hero-text narrow">
+          This report summarizes the purpose, technologies, features, and design decisions behind the project.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-shell">
+      <div class="container">
+        <div class="timeline">
+          <article>
+            <h2>Website purpose</h2>
+            <p>
+              The website represents a fictional Rwandan electronics and digital support company called
+              JD Electronics Rwanda. Its goal is to present the company identity, services, products, and
+              contact options through a modern, responsive, and user-friendly experience.
+            </p>
+          </article>
+          <article>
+            <h2>Tools and technologies used</h2>
+            <p>HTML5 was used for semantic page structure, CSS3 for styling and responsiveness, and JavaScript for interactivity and dynamic behavior.</p>
+          </article>
+          <article>
+            <h2>Key features implemented</h2>
+            <p>The project includes six pages, a responsive navigation menu, a homepage slider, modal popups, a dynamic greeting and clock, a dark/light theme toggle, and contact form validation.</p>
+          </article>
+          <article>
+            <h2>Challenges and solutions</h2>
+            <p>
+              The main challenge was transforming a single-file demo into a proper multi-page submission.
+              This was solved by restructuring the project into separate HTML pages with shared CSS and
+              JavaScript files. Another challenge was producing an original design without relying on templates,
+              which led to the custom blue-led visual system used throughout the site.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark">JD</span>
+          <span><strong>JD Electronics</strong><small>Rwanda</small></span>
+        </a>
+        <p>Reliable electronics, practical support, and a more human digital experience for Rwanda.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>KG 7 Ave, Kigali Innovation District</p>
+        <p>+250 788 456 321</p>
+        <p>info@jdelectronics.rw</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year></span> JD Electronics Rwanda. All rights reserved.</p>
+      <a href="report.md">Markdown Version</a>
+    </div>
+  </footer>
+
+  <div class="modal" data-modal>
+    <div class="modal-card">
+      <button class="modal-close" type="button" aria-label="Close dialog" data-modal-close>Close</button>
+      <div class="modal-media" data-modal-media></div>
+      <h3 data-modal-title>Title</h3>
+      <p data-modal-body>Content</p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
